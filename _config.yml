@@ -1,0 +1,22 @@
+title: Amval's Blog
+description: Personal blog
+url: "https://amval.github.io"
+
+theme: minima
+
+# Your social links (uncomment and fill in what you use)
+# minima:
+#   social_links:
+#     - { platform: github, user_url: "https://github.com/Amval" }
+#     - { platform: twitter, user_url: "https://twitter.com/yourhandle" }
+#     - { platform: linkedin, user_url: "https://linkedin.com/in/yourprofile" }
+
+# Show excerpts on the homepage
+show_excerpts: true
+
+# Build settings
+markdown: kramdown
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
